@@ -27,6 +27,8 @@ YOUTUBE
 
 **REFERENCE : -**
 
+How to define the width of a cell? | iText Developers. (2018). Retrieved from https://developers.itextpdf.com/question/how-define-width-cell
+
 How to Read Excel files in Java using Apache POI. (2018). Retrieved from https://www.callicoder.com/java-read-excel-file-apache-poi/
 
 How to Read Excel Files in Java using Apache POI. (2018). Retrieved from https://www.codejava.net/coding/how-to-read-excel-files-in-java-using-apache-poi
