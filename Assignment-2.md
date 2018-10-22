@@ -18,6 +18,8 @@ Develop the system using MAVEN and IntelliJ IDEA. The system will read data from
 
 **UML DIAGRAM : -**
 
+![](https://i.imgur.com/CKUdAxF.png)
+
 **VIDEO PRESENTATION : -**
 YOUTUBE
 
